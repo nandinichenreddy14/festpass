@@ -4,13 +4,13 @@ import com.festpass.enums.Role;
 
 public abstract class User {
     private static int nextId = 1;
-    private int id;
+    private final int id;
     private String name;
     private String email;
     private String passwordHash;
-    private Role role;
+    private final Role role;
 
-    public User(String name, String email, String passwordHash, Role role) {
+    protected User(String name, String email, String passwordHash, Role role) {
         this.id = nextId;
         nextId++;
         this.name = name;
